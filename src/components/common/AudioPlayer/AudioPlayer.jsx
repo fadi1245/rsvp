@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { COLORS, COLORSS } from "../../../utils";
+import { COLORS} from "../../../utils";
 
 export function AudioPlayer() {
   const [playing, setPlaying] = useState(false);
@@ -31,7 +31,7 @@ export function AudioPlayer() {
       >
         {playing ? (
           <span style={{ display: "flex", gap: 2.5, alignItems: "flex-end", height: 14 }}>
-            <span style={{ width: 2, height: 14, background: COLORSS.navy, animation: "pulse 1s infinite alternate" }} />
+            <span style={{ width: 2, height: 14, background: COLORS.navy, animation: "pulse 1s infinite alternate" }} />
             <span style={{ width: 2, height: 8, background: COLORS.navy, animation: "pulse 0.7s infinite alternate" }} />
             <span style={{ width: 2, height: 12, background: COLORS.navy, animation: "pulse 1.2s infinite alternate" }} />
           </span>

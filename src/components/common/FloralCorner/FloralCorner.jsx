@@ -1,4 +1,4 @@
-import { COLORS} from "./utils";
+import { COLORS } from "../../../utils";
 
 
 function FloralCorner({ pos, size = 110 }) {

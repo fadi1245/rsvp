@@ -1,5 +1,5 @@
 import { useId } from "react";
-import { COLORS} from "./utils";
+import { COLORS } from "../../../utils";
 
 
 function HStrip({ pos }) {
