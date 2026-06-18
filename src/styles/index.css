@@ -1,0 +1,53 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #ede7d5;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(45, 74, 122, 0.18);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2d4a7a;
+  border-radius: 3px;
+}
+
+input:focus {
+  border-color: #1a3260 !important;
+  box-shadow: 0 0 0 3px rgba(45, 74, 122, 0.1);
+}
+
+.detail-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(45, 74, 122, 0.06);
+  border-color: rgba(45, 74, 122, 0.3) !important;
+}
+
+.rsvp-submit-btn:hover {
+  background: #2d4a7a !important;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(45, 74, 122, 0.2);
+}
+
+.img-container:hover img {
+  transform: scale(1.03);
+  filter: sepia(10%) brightness(1) contrast(1.1) !important;
+}
+
+.img-container:hover .img-corner {
+  width: 40px !important;
+  height: 40px !important;
+  border-width: 2px !important;
+}
